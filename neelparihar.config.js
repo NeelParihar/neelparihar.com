@@ -62,28 +62,43 @@ export default {
       {
         name: "BlackRock",
         url: "https://www.blackrock.com/",
-        note: "Working on the design system, a custom CMS and AI.",
+        note: "Working on 1BLK, the design system behind BlackRock's digital products, and a custom CMS that spans BlackRock, iShares and Aladdin.",
         roles: [{ title: "SDE 2", period: "Jan 2026 - Present" }],
       },
       {
         name: "Rivi",
         logo: "/images/rivi-logo.png",
         url: "https://rivi.co/",
-        note: "Led the Decathlon Play frontend and built the Rivi AI SDK.",
-        roles: [{ title: "Software Engineer, Full Stack", period: "Feb 2023 - Dec 2025" }],
+        note: "Built the Rivi AI SDKs for React, Angular and JS, voice and multimedia travel agents, and a design system for travel. Led the Decathlon Play frontend.",
+        roles: [{ title: "SDE", period: "Feb 2023 - Dec 2025" }],
       },
       {
         name: "TerminusDB",
         logo: "/images/terminusdb-mark.png",
         url: "https://terminusdb.org/",
+        note: "Maintained the open-source TerminusDB JavaScript client and built features for TerminusX.",
         roles: [{ title: "Software Engineer, Frontend", period: "Jul 2021 - Jul 2022" }],
       },
       {
         name: "Classplus",
         logo: "/images/classplus-mark.png",
         url: "https://classplusapp.com/",
-        roles: [{ title: "Software Engineering Intern", period: "Nov 2020 - Mar 2021" }],
+        note: "Worked on the backend for the test portal and the chat engine.",
+        roles: [{ title: "Engineering Intern", period: "Nov 2020 - Mar 2021" }],
       },
+    ],
+  },
+  // "Toolbox" list on the homepage
+  skills: {
+    enabled: true,
+    meta: [
+      { group: "Languages", items: ["JavaScript", "TypeScript", "Python", "Node.js (Express)"] },
+      { group: "Web", items: ["React", "Next.js", "Angular", "Redux", "HTML5"] },
+      { group: "Databases", items: ["MongoDB", "MySQL", "Supabase"] },
+      { group: "Styling", items: ["Tailwind CSS", "CSS", "SCSS"] },
+      { group: "Build tools", items: ["Webpack", "Gulp"] },
+      { group: "Version control", items: ["Git"] },
+      { group: "Also", items: ["Machine learning", "Neural nets", "PWA", "Service workers", "Redis"] },
     ],
   },
   recommendations: {
@@ -150,9 +165,9 @@ export default {
         signOut: "sign out",
       },
       hero: {
-        headline: "I like building the parts of software people actually touch.",
+        headline: "I care about the craft, from a pixel-perfect UI to the system underneath it.",
         description:
-          "I'm Neel, a software engineer based in Mumbai. At BlackRock I work on our design system, a custom CMS and AI. Before that I led the frontend for Decathlon Play at Rivi, built Rivi's AI chat SDK, and maintained TerminusDB's JavaScript client. These days I write about working alongside coding agents, and build small tools like retrace to see what they're actually doing.",
+          "I'm Neel, a software engineer with 5+ years of building products where design meets technology. These days I'm at BlackRock in Mumbai, working on the 1BLK design system and a custom CMS that spans BlackRock, iShares and Aladdin. Before that I built AI SDKs, voice and multimedia agents, and design systems for travel at Rivi, and worked on open-source knowledge graph tooling at TerminusDB.",
       },
       home: {
         shelfKicker: "neel's workbench",
@@ -163,6 +178,7 @@ export default {
         allWriting: "All writing",
         workHeader: "Work",
         downloadCv: "Download CV",
+        toolboxHeader: "Toolbox",
         kindWordsHeader: "Kind words",
         kindWordsSubtext:
           "Recommendations from managers and teammates over the years, straight from",

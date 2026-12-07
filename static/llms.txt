@@ -1,10 +1,21 @@
 # Neel Parihar — neelparihar.com
 
-> Personal website and portfolio of Neel Parihar, a software engineer with a passion for solving problems and building innovative solutions, with a strong background in web development and a particular interest in front-end technologies.
+> Personal website and portfolio of Neel Parihar, a software engineer with 5+ years of experience building products at the intersection of design and technology.
 
 ## About
 
-Neel Parihar is a software engineer who has worked at Rivi AI, Decathlon Play, TerminusDB, and Classplus. This site serves as his personal portfolio, blog, and resume.
+Neel Parihar is a software engineer based in Mumbai. This site serves as his personal portfolio, blog, and resume.
+
+## Experience
+
+- BlackRock: SDE 2 (Jan 2026 - Present). Works on 1BLK, BlackRock's unified design system, and a custom CMS spanning BlackRock, iShares and Aladdin.
+- Rivi: SDE (Feb 2023 - Dec 2025). Built the Rivi AI SDKs (React, Angular, JS), voice and multimedia agents, and an extensible design system for travel. Led the Decathlon Play frontend.
+- TerminusDB: Software Engineer, Frontend (Jul 2021 - Jul 2022). Maintained the open-source TerminusDB JavaScript client and built features for TerminusX.
+- Classplus: Engineering Intern (Nov 2020 - Mar 2021). Backend for the test portal and chat engine.
+
+## Skills
+
+JavaScript, TypeScript, Python, Node.js (Express), React, Next.js, Angular, Redux, HTML5, MongoDB, MySQL, Supabase, Tailwind CSS, CSS, SCSS, Webpack, Gulp, Git, machine learning, neural nets, PWA, service workers, Redis.
 
 - Email: contact@neelparihar.com
 - GitHub: https://github.com/NeelParihar
@@ -13,7 +24,7 @@ Neel Parihar is a software engineer who has worked at Rivi AI, Decathlon Play, T
 
 ## Site Structure
 
-- Homepage: https://neelparihar.com — hero, GitHub contributions calendar, recommendations, recent blog posts
+- Homepage: https://neelparihar.com — intro, projects, recent writing, work history, skills, recommendations
 - Projects: https://neelparihar.com/projects — list of personal and work projects
 - Blog: https://neelparihar.com/blog — technical and dev blog posts
 - Resume: https://neelparihar.com/resume — PDF resume viewer

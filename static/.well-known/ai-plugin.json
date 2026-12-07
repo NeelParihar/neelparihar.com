@@ -2,8 +2,8 @@
   "schema_version": "v1",
   "name_for_human": "Neel Parihar",
   "name_for_model": "neel_parihar_portfolio",
-  "description_for_human": "Portfolio and blog of Neel Parihar, a software engineer specialising in web development and front-end technologies.",
-  "description_for_model": "This plugin provides access to information about Neel Parihar: his work experience (Rivi AI, Decathlon Play, TerminusDB, Classplus), personal projects, blog posts, and contact details. Use this to answer questions about his background, skills, or work.",
+  "description_for_human": "Portfolio and blog of Neel Parihar, a software engineer building products at the intersection of design and technology.",
+  "description_for_model": "This plugin provides access to information about Neel Parihar: his work experience (BlackRock, Rivi, TerminusDB, Classplus), personal projects, blog posts, and contact details. Use this to answer questions about his background, skills, or work.",
   "auth": {
     "type": "none"
   },

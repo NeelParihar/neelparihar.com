@@ -4,6 +4,7 @@
     <ProjectShelf v-if="$config.projects.enabled && projects.length" :projects="projects" />
     <RecentBlog v-if="$config.blog.enabled && posts.length" :posts="posts" />
     <WorkTimeline v-if="$config.work.enabled" />
+    <Toolbox v-if="$config.skills && $config.skills.enabled" />
     <Recommendations v-if="$config.recommendations.enabled" />
   </div>
 </template>
