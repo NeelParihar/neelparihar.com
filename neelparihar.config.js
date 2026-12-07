@@ -59,6 +59,11 @@ export default {
     enabled: true,
     meta: [
       {
+        name: "BlackRock",
+        src: "/images/blackrock.svg",
+        url: "https://www.blackrock.com/",
+      },
+      {
         name: "Rivi AI",
         src: "/images/rivi-logo.png",
         url: "https://rivi.co/",
