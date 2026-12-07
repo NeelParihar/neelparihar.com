@@ -54,34 +54,34 @@ export default {
       },
     ],
   },
-  workedAt: {
-    // add logos in static and at max add 3/4
+  // Work timeline on the homepage, newest first.
+  // logo is optional: without one, a lettered tile is shown.
+  work: {
     enabled: true,
     meta: [
       {
         name: "BlackRock",
-        src: "/images/blackrock.svg",
         url: "https://www.blackrock.com/",
+        roles: [{ title: "Software Engineer", period: "2025 - Present" }],
       },
       {
-        name: "Rivi AI",
-        src: "/images/rivi-logo.png",
+        name: "Rivi",
+        logo: "/images/rivi-logo.png",
         url: "https://rivi.co/",
-      },
-      {
-        name: "Decathlon Play",
-        src: "/images/decathlon-new.png",
-        url: "https://play.decathlon.in/",
+        note: "Led the Decathlon Play frontend and built the Rivi AI SDK.",
+        roles: [{ title: "Software Engineer, Full Stack", period: "Feb 2023 - 2025" }],
       },
       {
         name: "TerminusDB",
-        src: "/images/terminusdb.png",
+        logo: "/images/terminusdb-mark.png",
         url: "https://terminusdb.org/",
+        roles: [{ title: "Software Engineer, Frontend", period: "Jul 2021 - Jul 2022" }],
       },
       {
         name: "Classplus",
-        src: "/images/classplus.png",
+        logo: "/images/classplus-mark.png",
         url: "https://classplusapp.com/",
+        roles: [{ title: "Software Engineering Intern", period: "Nov 2020 - Mar 2021" }],
       },
     ],
   },
@@ -91,6 +91,7 @@ export default {
       {
         name: "Harikrupa Padmanabhan",
         designation: "Delivery Head, Decathlon",
+        relation: "Worked with me on Decathlon Play",
         image: "/images/harikrupa.png",
         linkedin: "https://www.linkedin.com/in/harikrupa/",
         content:
@@ -99,6 +100,7 @@ export default {
       {
         name: "Gavin Mendel-Gleason",
         designation: "Founder/CTO, TerminusDB",
+        relation: "Worked with me at TerminusDB",
         image: "/images/gavin.png",
         linkedin: "https://www.linkedin.com/in/gavinmendelgleason/",
         content:
@@ -107,6 +109,7 @@ export default {
       {
         name: "Ankita Chaudhary",
         designation: "VP of Product & Strategy, Rivi",
+        relation: "Worked with me at Rivi",
         image: "/images/avatar-placeholder.svg", // placeholder until a real photo is added
         linkedin: "https://www.linkedin.com/in/chaudhary-ankita/",
         content:
@@ -146,11 +149,22 @@ export default {
         signOut: "sign out",
       },
       hero: {
-        iBlogTech: "i blog tech",
-        haveALook: "have a look",
-        friendlyNeighborhood: "your friendly neighborhood developer",
+        headline: "I like building the parts of software people actually touch.",
         description:
-          "I am a software engineer with a passion for solving problems and building innovative solutions. I have a strong background in web development and a particular interest in front-end technologies.",
+          "I'm Neel, a software engineer based in Mumbai, currently at BlackRock. Before that I led the frontend for Decathlon Play at Rivi, built Rivi's AI chat SDK, and maintained TerminusDB's JavaScript client. These days I write about working alongside coding agents, and build small tools like retrace to see what they're actually doing.",
+      },
+      home: {
+        shelfKicker: "neel's workbench",
+        shelfHeader: "A few things I've built",
+        shelfLink: "See the whole shelf",
+        writingHeader: "Writing",
+        readArticle: "Read article",
+        allWriting: "All writing",
+        workHeader: "Work",
+        downloadCv: "Download CV",
+        kindWordsHeader: "Kind words",
+        kindWordsSubtext:
+          "Recommendations from managers and teammates over the years, straight from",
       },
       githubCalendar: {
         header: "contributions",

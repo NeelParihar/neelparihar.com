@@ -1,151 +1,65 @@
 <template>
-  <div class="relative bg-white overflow-hidden">
-    <div class="relative">
-      <main class="">
-        <div class="mx-auto py-8 max-w-7xl border-l border-r border-dashed border-gray-200">
-          <div data-aos="zoom-in" class="lg:grid lg:grid-cols-12">
-            <div
-              class="px-4 sm:px-6 lg:border-r lg:border-dashed lg:border-gray-200 sm:text-center md:max-w-2xl md:mx-auto lg:col-span-6 lg:text-left lg:flex lg:items-center">
-              <div>
-                <nuxt-link v-if="$config.blog.enabled" :to="localePath('/blog')"
-                  class="group inline-flex hover:bg-gray-100 items-center text-gray-800 bg-gray-50 border border-gray-200 rounded-full p-0.5 pr-2 sm:text-base lg:text-sm xl:text-base hover:text-gray-900">
-                  <span
-                    class="px-3 py-0.5 text-white text-xs font-semibold leading-5 tracking-wide bg-primary rounded-full">{{
-                      $t('hero.iBlogTech')
-                    }}</span>
-                  <span class="ml-4 text-xs">{{ $t('hero.haveALook') }}</span>
-                  <svg
-                    class="transition duration-500 transform block group-hover:rotate-180 hover-arrow ml-2 w-5 h-5 text-gray-500"
-                    xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                    <path fill-rule="evenodd"
-                      d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z"
-                      clip-rule="evenodd" />
-                  </svg>
-                </nuxt-link>
-                <h1
-                  class="mt-4 text-3xl tracking-tight font-extrabold text-gray-800 sm:mt-5 sm:leading-none lg:mt-6 lg:text-3xl xl:text-3xl">
-                 {{ $t('hero.friendlyNeighborhood') }}
-                  
-                </h1>
-                <p class="mt-3 text-base text-gray-600 sm:mt-5">
-                  {{ $t('hero.description') }}
-                </p>
-                <p v-if="$config.workedAt.enabled"
-                  class="mt-8 text-sm text-gray lowercase tracking-wide font-semibold sm:mt-10">Worked for</p>
-                <div v-if="$config.workedAt.enabled" class="mt-5 w-full sm:mx-auto lg:ml-0">
-                  <div class="flex flex-wrap space-x-1 items-start items-center space-x-4 md:space-x-8">
-                    <div v-for="(firm, index) in $config.workedAt.meta" :key="index">
-                      <a :href="firm.url" target="_blank" rel="noreferrer" class="flex items-center justify-center">
-                        <img :src="firm.src" class="h-8 rounded-sm sm:h-10" :alt="firm.name" />
-                      </a>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="mt-8 px-5 sm:mt-16 lg:mt-0 lg:col-span-6">
-              <div
-                class="flex-shrink-0 w-full sm:mx-auto flex flex-1 items-center justify-center rounded-lg sm:overflow-hidden"
-                style="position:relative" id="imageAvatar">
-                <img class="rounded-md h-80" :src="$config.image" :alt="$config.name" />
-                <div class="eye-patch" style="left: 254px; top: 118px;"> </div>
-                <div class="eye-patch" style="left: 322px; top: 118px;"></div>
-                <img class="eye" style="left: 262px; top: 116px;" src="/images/eye2.png" alt="eye1" />
-                <img class="eye" style="left: 322px; top: 116px;" src="/images/eye2.png" alt="eye2" />
-              </div>
-            </div>
-          </div>
-        </div>
-      </main>
+  <section class="mx-auto max-w-3xl px-5 pt-16 sm:pt-24">
+    <img
+      :src="$config.image"
+      :alt="$config.name"
+      class="h-16 w-16 rounded-full bg-stone-100 object-cover ring-1 ring-stone-200"
+    />
+    <h1 class="mt-8 text-4xl font-bold leading-tight tracking-tight text-stone-900 sm:text-5xl sm:leading-tight">
+      {{ $t('hero.headline') }}
+    </h1>
+    <p class="mt-6 text-base leading-7 text-stone-600 sm:text-lg sm:leading-8">
+      {{ $t('hero.description') }}
+    </p>
+
+    <div class="mt-8 flex items-center gap-6 text-stone-500">
+      <a
+        v-for="link in socialLinks"
+        :key="link.label"
+        :href="link.href"
+        target="_blank"
+        rel="noreferrer"
+        :aria-label="link.label"
+        class="transition-colors hover:text-stone-900"
+      >
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path :d="link.icon" />
+        </svg>
+      </a>
+      <a
+        v-if="$config.email"
+        :href="`mailto:${$config.email}`"
+        aria-label="Email"
+        class="transition-colors hover:text-stone-900"
+      >
+        <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="m3.5 6 8.5 7 8.5-7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
     </div>
-  </div>
+  </section>
 </template>
 
-<style scoped>
-.eye {
-  position: absolute;
-  width: 16px;
-}
-
-.eye-patch {
-  position: absolute;
-  width: 30px;
-  height: 20px;
-  background: #ffdbb4;
-}
-
-@media (max-width: 1278px) {
-  .eye {
-    display: none;
-  }
-
-  .eye-patch {
-    display: none;
-  }
-}
-</style>
-
 <script>
+const ICONS = {
+  x: 'M17.75 3h3.07l-6.7 7.66L22 21h-6.17l-4.83-6.32L5.47 21H2.4l7.17-8.2L2 3h6.33l4.37 5.77L17.75 3Zm-1.08 16.17h1.7L7.4 4.74H5.58l11.09 14.43Z',
+  instagram: 'M12 2.2c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.22-1.66 4.77-4.92 4.92-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85C2.38 3.92 3.9 2.38 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16Zm0 1.8c-3.15 0-3.5.01-4.74.07-2.32.1-3.4 1.2-3.5 3.5C3.71 8.8 3.7 9.17 3.7 12s.01 3.2.07 4.43c.1 2.3 1.18 3.4 3.5 3.5 1.24.06 1.6.07 4.74.07s3.5-.01 4.74-.07c2.32-.1 3.4-1.2 3.5-3.5.06-1.23.07-1.6.07-4.43s-.01-3.2-.07-4.43c-.1-2.3-1.18-3.4-3.5-3.5C15.5 4.01 15.15 4 12 4Zm0 3.06a4.94 4.94 0 1 1 0 9.88 4.94 4.94 0 0 1 0-9.88Zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28Zm5.14-3.16a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z',
+  github: 'M12 2C6.48 2 2 6.48 2 12.02c0 4.42 2.87 8.17 6.84 9.5.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03A9.56 9.56 0 0 1 12 6.84c.85 0 1.71.12 2.5.34 1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.94.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10.02 10.02 0 0 0 22 12.02C22 6.48 17.52 2 12 2Z',
+  linkedin: 'M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z',
+}
+
 export default {
-
-  mounted() {
-    const main = document.getElementById("imageAvatar");
-
-    const rekt = main.getBoundingClientRect();
-
-    const mainX = rekt.left + rekt.width / 2;
-    const mainY = rekt.top + rekt.height / 2;
-
-    this._mouseMoveHandler = (e) => {
-      const mouseX = e.clientX
-      const mouseY = e.clientY
-
-      const deg = this.getRotateAngle(mouseX, mouseY, mainX, mainY);
-
-      const eyes = document.querySelectorAll(".eye");
-
-      eyes.forEach((eye) => {
-        eye.style.transform = `rotate(${90 + deg}deg)`;
-      })
-    };
-    document.addEventListener("mousemove", this._mouseMoveHandler);
+  computed: {
+    socialLinks() {
+      const s = this.$config.social || {}
+      return [
+        s.twitter && { label: 'X', href: `https://x.com/${s.twitter}`, icon: ICONS.x },
+        s.instagram && { label: 'Instagram', href: `https://instagram.com/${s.instagram}`, icon: ICONS.instagram },
+        s.github && { label: 'GitHub', href: `https://github.com/${s.github}`, icon: ICONS.github },
+        s.linkedin && { label: 'LinkedIn', href: `https://linkedin.com/in/${s.linkedin}`, icon: ICONS.linkedin },
+      ].filter(Boolean)
+    },
   },
-  beforeDestroy() {
-    document.removeEventListener("mousemove", this._mouseMoveHandler);
-  },
-  data() {
-    return {
-
-    }
-  },
-  methods: {
-    getRotateAngle(cx, cy, ex, ey) {
-      const dy = ey - cy;
-      const dx = ex - cx;
-      const rad = Math.atan2(dy, dx);
-      const deg = rad * 180 / Math.PI;
-      return deg;
-    }
-  }
 }
 </script>
-
-<style scoped>
->>>.vue-typer .custom.char {
-  @apply text-primary;
-}
-
->>>.vue-typer .custom.char.selected {
-  @apply bg-primary text-white;
-}
-
->>>.vue-typer .custom.caret {
-  width: 5px;
-  @apply bg-primary;
-}
-
-.hover-arrow {
-  position: relative;
-  stroke-width: 1px;
-}
-</style>

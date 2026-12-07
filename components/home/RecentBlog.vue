@@ -1,27 +1,47 @@
 <template>
-  <div v-if="$config.blog.enabled" class="bg-white border-t border-b border-dashed border-gray-700">
-    <div data-aos="fade-up" class="max-w-7xl pb-6 mx-auto border-l border-r border-dashed border-gray-700">
-      <div class="max-w-prose text-center mx-auto py-4">
-       <!-- <p class="text-xs leading-6 text-indigo-600 font-semibold tracking-wide lowercase">{{ $t('recentBlog.subtext') }}</p> -->
-        <nuxt-link :to="localePath('/blog')" class="mt-2 text-3xl hover:text-hot-pink leading-8 font-extrabold tracking-tight text-gray-800">{{ $t('recentBlog.header') }}</nuxt-link>
-      </div>
-      <div data-aos="zoom-in" class="gap-4 mx-4 grid max-w-7xl grid-flow-row sm:grid-flow-col">
-        <BlogCard v-for="post in posts" :key="post.slug" :post="post" />
-      </div>
+  <section class="mx-auto mt-24 max-w-3xl px-5">
+    <div class="flex items-baseline justify-between gap-4">
+      <h2 class="text-2xl font-semibold tracking-tight text-stone-900">{{ $t('home.writingHeader') }}</h2>
+      <nuxt-link
+        :to="localePath('/blog')"
+        class="shrink-0 text-sm text-stone-500 transition-colors hover:text-stone-900"
+      >{{ $t('home.allWriting') }} &rarr;</nuxt-link>
     </div>
-  </div>
+
+    <ol class="mt-10 space-y-12">
+      <li v-for="post in posts" :key="post.slug">
+        <article class="group">
+          <time :datetime="post.createdAt" class="border-l-2 border-stone-200 pl-3 text-sm text-stone-500">
+            {{ formatDate(post.createdAt) }}
+          </time>
+          <h3 class="mt-3 text-lg font-semibold tracking-tight text-stone-900">
+            <nuxt-link :to="localePath(`/blog/${post.slug}`)" class="hover:underline">{{ post.title }}</nuxt-link>
+          </h3>
+          <p class="mt-2 line-clamp-3 text-base leading-7 text-stone-600">{{ post.description }}</p>
+          <nuxt-link
+            :to="localePath(`/blog/${post.slug}`)"
+            class="mt-3 inline-block text-sm font-medium text-primary"
+            :aria-label="`${$t('home.readArticle')}: ${post.title}`"
+          >{{ $t('home.readArticle') }} &rsaquo;</nuxt-link>
+        </article>
+      </li>
+    </ol>
+  </section>
 </template>
 
 <script>
 export default {
   props: {
-    posts: {
-      type: Array
-    }
-  }
+    posts: { type: Array, required: true },
+  },
+  methods: {
+    formatDate(value) {
+      return new Date(value).toLocaleDateString('en-US', {
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric',
+      })
+    },
+  },
 }
 </script>
-
-<style scoped>
-
-</style>
