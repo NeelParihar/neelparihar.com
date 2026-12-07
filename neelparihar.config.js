@@ -62,14 +62,15 @@ export default {
       {
         name: "BlackRock",
         url: "https://www.blackrock.com/",
-        roles: [{ title: "Software Engineer", period: "2025 - Present" }],
+        note: "Working on the design system, a custom CMS and AI.",
+        roles: [{ title: "SDE 2", period: "Jan 2026 - Present" }],
       },
       {
         name: "Rivi",
         logo: "/images/rivi-logo.png",
         url: "https://rivi.co/",
         note: "Led the Decathlon Play frontend and built the Rivi AI SDK.",
-        roles: [{ title: "Software Engineer, Full Stack", period: "Feb 2023 - 2025" }],
+        roles: [{ title: "Software Engineer, Full Stack", period: "Feb 2023 - Dec 2025" }],
       },
       {
         name: "TerminusDB",
@@ -151,7 +152,7 @@ export default {
       hero: {
         headline: "I like building the parts of software people actually touch.",
         description:
-          "I'm Neel, a software engineer based in Mumbai, currently at BlackRock. Before that I led the frontend for Decathlon Play at Rivi, built Rivi's AI chat SDK, and maintained TerminusDB's JavaScript client. These days I write about working alongside coding agents, and build small tools like retrace to see what they're actually doing.",
+          "I'm Neel, a software engineer based in Mumbai. At BlackRock I work on our design system, a custom CMS and AI. Before that I led the frontend for Decathlon Play at Rivi, built Rivi's AI chat SDK, and maintained TerminusDB's JavaScript client. These days I write about working alongside coding agents, and build small tools like retrace to see what they're actually doing.",
       },
       home: {
         shelfKicker: "neel's workbench",
