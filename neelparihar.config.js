@@ -26,7 +26,7 @@ export default {
     instagram: "neelpariharr",
   },
   buyMeACoffee: {
-    enabled: true,
+    enabled: false,
     url: "https://www.buymeacoffee.com/neelparihar",
   },
   projects: {
