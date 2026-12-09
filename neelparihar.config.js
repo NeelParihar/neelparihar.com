@@ -92,13 +92,20 @@ export default {
   skills: {
     enabled: true,
     meta: [
-      { group: "Languages", items: ["JavaScript", "TypeScript", "Python", "Node.js (Express)"] },
-      { group: "Web", items: ["React", "Next.js", "Angular", "Redux", "HTML5"] },
-      { group: "Databases", items: ["MongoDB", "MySQL", "Supabase"] },
-      { group: "Styling", items: ["Tailwind CSS", "CSS", "SCSS"] },
-      { group: "Build tools", items: ["Webpack", "Gulp"] },
-      { group: "Version control", items: ["Git"] },
-      { group: "Also", items: ["Machine learning", "Neural nets", "PWA", "Service workers", "Redis"] },
+      { group: "Languages", items: ["TypeScript", "JavaScript", "Go", "SQL", "Python", "Rust"] },
+      {
+        group: "Frontend",
+        items: ["React", "TanStack", "Next.js", "Angular", "Ember.js", "React Native", "Redux", "Base UI", "Tailwind CSS", "SCSS", "HTML5"],
+      },
+      {
+        group: "Backend & data",
+        items: ["Node.js (Express)", "Postgres", "PostGIS", "MySQL", "MongoDB", "Supabase", "Bigtable", "Redis", "Temporal", "Kafka", "gRPC"],
+      },
+      {
+        group: "Platform & AI",
+        items: ["MCP", "OAuth", "Docker", "AWS / GCP", "Cloudflare Workers", "Prometheus", "Grafana", "Machine learning", "Neural nets"],
+      },
+      { group: "Tooling", items: ["Git", "Webpack", "Gulp", "PWA", "Service workers"] },
     ],
   },
   recommendations: {

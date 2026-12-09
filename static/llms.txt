@@ -15,7 +15,13 @@ Neel Parihar is a software engineer based in Mumbai. This site serves as his per
 
 ## Skills
 
-JavaScript, TypeScript, Python, Node.js (Express), React, Next.js, Angular, Redux, HTML5, MongoDB, MySQL, Supabase, Tailwind CSS, CSS, SCSS, Webpack, Gulp, Git, machine learning, neural nets, PWA, service workers, Redis.
+- Languages: TypeScript, JavaScript, Go, SQL, Python, Rust
+- Frontend: React, TanStack, Next.js, Angular, Ember.js, React Native, Redux, Base UI, Tailwind CSS, SCSS, HTML5
+- Backend & data: Node.js (Express), Postgres, PostGIS, MySQL, MongoDB, Supabase, Bigtable, Redis, Temporal, Kafka, gRPC
+- Platform & AI: MCP, OAuth, Docker, AWS / GCP, Cloudflare Workers, Prometheus, Grafana, machine learning, neural nets
+- Tooling: Git, Webpack, Gulp, PWA, service workers
+
+## Contact
 
 - Email: contact@neelparihar.com
 - GitHub: https://github.com/NeelParihar
